@@ -1,6 +1,5 @@
-const fetch = require("node-fetch");
-
-exports.handler = async () => {
+// Uses the global fetch available in the Node.js runtime (18+) on Netlify.
+export const handler = async () => {
   try {
     const response = await fetch("https://dev.to/api/articles/me/published", {
       headers: {

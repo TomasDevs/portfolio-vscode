@@ -38,10 +38,15 @@ export default [
     },
   },
   {
-    // Node.js (CommonJS) code: Express proxy and Netlify functions
+    // Node.js code: Express proxy (CommonJS) and Netlify functions (ESM)
     files: ['api/**/*.js', 'netlify/**/*.js'],
     languageOptions: {
       globals: globals.node,
+    },
+  },
+  {
+    files: ['api/**/*.js'],
+    languageOptions: {
       sourceType: 'commonjs',
     },
   },
