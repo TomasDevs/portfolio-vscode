@@ -4,15 +4,15 @@ const Timeline = () => {
   const events = [
     {
       date: "2025 – Present",
-      title: "Studying Information Science at CZU Prague",
+      title: "Master's Degree in Information Science at CZU Prague",
       description:
-        "Part-time studies at the Faculty of Economics and Management, Czech University of Life Sciences Prague. Expected graduation in 2027.",
+        "Part-time Master's (Ing.) studies at the Faculty of Economics and Management, Czech University of Life Sciences Prague. Expected graduation in 2027.",
     },
     {
-      date: "June 2025",
+      date: "September 2022 – June 2025",
       title: "Bachelor's Degree in Applied Informatics",
       description:
-        "Graduated from College of Polytechnics Jihlava with a Bachelor's degree.",
+        "Part-time studies at College of Polytechnics Jihlava, completed with a Bachelor's degree.",
     },
     {
       date: "February 2025 – Present",
