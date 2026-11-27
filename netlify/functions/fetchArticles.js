@@ -1,6 +1,6 @@
 const fetch = require("node-fetch");
 
-exports.handler = async (event, context) => {
+exports.handler = async () => {
   try {
     const response = await fetch("https://dev.to/api/articles/me/published", {
       headers: {
@@ -14,7 +14,7 @@ exports.handler = async (event, context) => {
       statusCode: 200,
       body: JSON.stringify(data),
     };
-  } catch (error) {
+  } catch {
     return {
       statusCode: 500,
       body: JSON.stringify({ error: "Failed to fetch articles" }),

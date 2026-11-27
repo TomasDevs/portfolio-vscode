@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import ArticleCard from "../components/ArticleCard";
 import "../styles/Articles.scss";
 import "../styles/utils/loader.scss";

@@ -48,7 +48,7 @@
       "jpg": ["/images/portfolio-480.jpg", "/images/portfolio-720.jpg"]
     },
     "tags": ["HTML", "SCSS", "React", "API", "Node.js", "Express"],
-    "code": "https://github.com/TomasDevs/portfolio",
+    "code": "https://github.com/TomasDevs/portfolio-vscode",
     "demo": "https://tomasdevs.netlify.app/"
   },
   {

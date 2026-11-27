@@ -1,97 +1,165 @@
+import { Fragment } from "react";
 import "../styles/Home.scss";
 
-const Home = () => {
-  const name = "Tomas Stveracek";
-  const role = "Frontend Developer";
-  const location = "Czechia";
-  const skills = [
-    "HTML5",
-    "CSS3",
-    "SASS",
-    "TailwindCSS",
-    "JavaScript",
-    "React",
-    "Node.js",
-    "Twig",
-    "GSAP",
-    "Alpine.js",
-    "Swiper.js",
-    "WordPress",
-    "Figma",
-    "Adobe Photoshop",
-  ];
+const name = "Tomas Stveracek";
+const role = "Frontend Developer";
+const location = "Czechia";
+const skills = [
+  "HTML5",
+  "CSS3",
+  "SASS",
+  "TailwindCSS",
+  "JavaScript",
+  "TypeScript",
+  "React",
+  "Node.js",
+  "PHP",
+  "Twig",
+  "GSAP",
+  "Alpine.js",
+  "Swiper.js",
+  "WordPress",
+  "Shoptet",
+  "Figma",
+  "Adobe Photoshop",
+];
 
+const SKILLS_PER_LINE = 5;
+
+const indent = (level) => " ".repeat(level * 2);
+const str = (value) => <span className="string">&quot;{value}&quot;</span>;
+const kw = (value) => <span className="keyword">{value}</span>;
+const v = (value) => <span className="variable">{value}</span>;
+const el = (value) => <span className="element">{value}</span>;
+
+const skillLines = [];
+for (let i = 0; i < skills.length; i += SKILLS_PER_LINE) {
+  const chunk = skills.slice(i, i + SKILLS_PER_LINE);
+  const isFirst = i === 0;
+  const isLast = i + SKILLS_PER_LINE >= skills.length;
+  const items = chunk.map((skill) => `"${skill}"`).join(", ");
+  skillLines.push({
+    level: isFirst ? 1 : 2,
+    content: (
+      <>
+        {isFirst && (
+          <>
+            {kw("const")} {v("skills")} ={" "}
+          </>
+        )}
+        <span className="array">
+          {isFirst && "["}
+          {items}
+          {isLast ? "]" : ","}
+        </span>
+        {isLast && ";"}
+      </>
+    ),
+  });
+}
+
+const lines = [
+  {
+    level: 0,
+    content: (
+      <>
+        {kw("import")} React {kw("from")} {str("react")};
+      </>
+    ),
+  },
+  { level: 0, content: null },
+  {
+    level: 0,
+    content: (
+      <>
+        {kw("const")} {v("Person")} = () =&gt; {"{"}
+      </>
+    ),
+  },
+  {
+    level: 1,
+    content: (
+      <>
+        {kw("const")} {v("name")} = {str(name)};
+      </>
+    ),
+  },
+  {
+    level: 1,
+    content: (
+      <>
+        {kw("const")} {v("role")} = {str(role)};
+      </>
+    ),
+  },
+  {
+    level: 1,
+    content: (
+      <>
+        {kw("const")} {v("location")} = {str(location)};
+      </>
+    ),
+  },
+  ...skillLines,
+  { level: 1, content: <>{kw("return")} (</> },
+  { level: 2, content: <>&lt;{el("div")}&gt;</> },
+  {
+    level: 3,
+    content: (
+      <>
+        &lt;{el("h1")}&gt;My name is {"{"}
+        {v("name")}
+        {"}"}.&lt;/{el("h1")}&gt;
+      </>
+    ),
+  },
+  {
+    level: 3,
+    content: (
+      <>
+        &lt;{el("p")}&gt;I am a {"{"}
+        {v("role")}
+        {"}"} based in {"{"}
+        {v("location")}
+        {"}"}.&lt;/{el("p")}&gt;
+      </>
+    ),
+  },
+  {
+    level: 3,
+    content: (
+      <>
+        &lt;{el("p")}&gt;Skills: {"{"}
+        {v("skills")}.join(&quot;, &quot;){"}"}.&lt;/{el("p")}&gt;
+      </>
+    ),
+  },
+  { level: 2, content: <>&lt;/{el("div")}&gt;</> },
+  { level: 1, content: <>);</> },
+  { level: 0, content: <>{"};"}</> },
+  {
+    level: 0,
+    content: (
+      <>
+        {kw("export default")} {v("Person")};
+      </>
+    ),
+  },
+];
+
+const Home = () => {
   return (
     <div className="home-page">
       <pre>
         <code>
-          <span className="line-number">1</span>{" "}
-          <span className="keyword">import</span> React{" "}
-          <span className="keyword">from</span>{" "}
-          <span className="string">"react"</span>; {"\n"}
-          <span className="line-number">2</span> {"\n"}
-          <span className="line-number">3</span>{" "}
-          <span className="keyword">const</span>{" "}
-          <span className="variable">Person</span> = () =&gt; {"{"} {"\n"}
-          <span className="line-number">4</span> &nbsp;&nbsp;
-          <span className="keyword">const</span>{" "}
-          <span className="variable">name</span> ={" "}
-          <span className="string">"Tomas Stveracek"</span>; {"\n"}
-          <span className="line-number">5</span> &nbsp;&nbsp;
-          <span className="keyword">const</span>{" "}
-          <span className="variable">role</span> ={" "}
-          <span className="string">"Frontend Developer"</span>;{" "}
-          {"\n"}
-          <span className="line-number">6</span> &nbsp;&nbsp;
-          <span className="keyword">const</span>{" "}
-          <span className="variable">location</span> ={" "}
-          <span className="string">"Czechia"</span>;{" "}
-          {"\n"}
-          <span className="line-number">7</span> &nbsp;&nbsp;
-          <span className="keyword">const</span>{" "}
-          <span className="variable">skills</span> ={" "}
-          <span className="array">
-            ["HTML5", "CSS3", "SASS", "TailwindCSS", "JavaScript", "React",
-          </span>
-          {"\n"}
-          <span className="line-number">8</span> &nbsp;&nbsp;&nbsp;&nbsp;
-          <span className="array">
-            "Node.js", "Twig", "GSAP", "Alpine.js", "Swiper.js", "WordPress",
-          </span>
-          {"\n"}
-          <span className="line-number">9</span> &nbsp;&nbsp;&nbsp;&nbsp;
-          <span className="array">
-            "Figma", "Adobe Photoshop"]
-          </span>
-          ; {"\n"}
-          <span className="line-number">10</span> &nbsp;&nbsp;
-          <span className="keyword">return</span> ({"\n"}
-          <span className="line-number">11</span> &nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">div</span>&gt;{"\n"}
-          <span className="line-number">12</span>{" "}
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">h1</span>&gt;My name is {"{"}
-          <span className="variable">name</span>
-          {"}"}.&lt;/<span className="element">h1</span>&gt;{"\n"}
-          <span className="line-number">13</span>{" "}
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">p</span>&gt;I am a {"{"}
-          <span className="variable">role</span>
-          {"}"} based in {"{"}
-          <span className="variable">location</span>
-          {"}"}.&lt;/<span className="element">p</span>&gt;{"\n"}
-          <span className="line-number">14</span>{" "}
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">p</span>&gt;Skills: {"{"}
-          <span className="variable">skills</span>.join(", "){"}"}.&lt;/
-          <span className="element">p</span>&gt;{"\n"}
-          <span className="line-number">15</span> &nbsp;&nbsp;&nbsp;&nbsp;&lt;/
-          <span className="element">div</span>&gt;{"\n"}
-          <span className="line-number">16</span> &nbsp;&nbsp;); {"\n"}
-          <span className="line-number">17</span> {"};"} {"\n"}
-          <span className="line-number">18</span>{" "}
-          <span className="keyword">export default</span>{" "}
-          <span className="variable">Person</span>;
+          {lines.map((line, index) => (
+            <Fragment key={index}>
+              <span className="line-number">{index + 1}</span>{" "}
+              {indent(line.level)}
+              {line.content}
+              {index < lines.length - 1 && "\n"}
+            </Fragment>
+          ))}
         </code>
       </pre>
     </div>

@@ -14,16 +14,25 @@ const Explorer = () => {
     <section className="explorer-section">
       <h2 className="explorer__title">Explorer</h2>
       <div className="explorer__portfolio">
-        <h3 className="explorer__portfolio-title" onClick={handleToggle}>
-          <img
-            src="/icons/arrow-down.svg"
-            width={20}
-            alt="Arrow toggle"
-            className={`explorer__arrow ${isOpen ? "-open" : "-closed"}`}
-          />
-          Portfolio
+        <h3 className="explorer__portfolio-title">
+          <button
+            type="button"
+            className="explorer__toggle"
+            aria-expanded={isOpen}
+            aria-controls="explorer-list"
+            onClick={handleToggle}>
+            <img
+              src="/icons/arrow-down.svg"
+              width={20}
+              alt=""
+              className={`explorer__arrow ${isOpen ? "-open" : "-closed"}`}
+            />
+            Portfolio
+          </button>
         </h3>
-        <ul className={`explorer__list ${isOpen ? "" : "-collapsed"}`}>
+        <ul
+          id="explorer-list"
+          className={`explorer__list ${isOpen ? "" : "-collapsed"}`}>
           <ExplorerItem to="/" icon="/icons/icon-react.svg" name="home.jsx" />
           <ExplorerItem
             to="/about"

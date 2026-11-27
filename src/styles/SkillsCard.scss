@@ -13,14 +13,27 @@
     padding: 1.5rem;
   }
 
-  &:hover {
+  &:is(a):hover {
     background-color: rgba(255, 255, 255, 0.1);
   }
 
+  &:focus-visible {
+    outline: 2px solid $highlight-color;
+    outline-offset: 2px;
+  }
+
   &__icon {
+    display: block;
     width: 2.5rem;
     height: 2.5rem;
     margin-bottom: 0.5rem;
+    object-fit: contain;
+  }
+
+  // Monochrome icons: flip them so they stay visible in each theme
+  body:not([data-theme="light"]) &__icon--dark,
+  body[data-theme="light"] &__icon--light {
+    filter: invert(1);
   }
 
   &__title {

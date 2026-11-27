@@ -10,17 +10,17 @@ const About = () => {
           <span className="line-number">1</span> &lt;
           <span className="element">!DOCTYPE</span> html&gt; {"\n"}
           <span className="line-number">2</span> &lt;
-          <span className="element">html</span> lang="en"&gt; {"\n"}
+          <span className="element">html</span> lang=&quot;en&quot;&gt; {"\n"}
           <span className="line-number">3</span> &nbsp;&nbsp;&lt;
           <span className="element">head</span>&gt; {"\n"}
           <span className="line-number">4</span> &nbsp;&nbsp;&nbsp;&nbsp;&lt;
           <span className="element">title</span>&gt;About Tomas Stveracek&lt;/
           <span className="element">title</span>&gt; {"\n"}
           <span className="line-number">5</span> &nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">meta</span> charSet="UTF-8" /&gt; {"\n"}
+          <span className="element">meta</span> charSet=&quot;UTF-8&quot; /&gt; {"\n"}
           <span className="line-number">6</span> &nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">meta</span> name="viewport"
-          content="width=device-width, initial-scale=1.0" /&gt; {"\n"}
+          <span className="element">meta</span> name=&quot;viewport&quot;
+          content=&quot;width=device-width, initial-scale=1.0&quot; /&gt; {"\n"}
           <span className="line-number">7</span> &nbsp;&nbsp;&lt;/
           <span className="element">head</span>&gt; {"\n"}
           <span className="line-number">8</span> &nbsp;&nbsp;&lt;
@@ -39,7 +39,7 @@ const About = () => {
           <span className="element">section</span>&gt; {"\n"}
           <span className="line-number">14</span>{" "}
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;
-          <span className="element">p</span>&gt;Hi, I'm Tomas 😊. Frontend Web
+          <span className="element">p</span>&gt;Hi, I&apos;m Tomas 😊. Frontend Web
           Developer 💻.&lt;/<span className="element">p</span>&gt; {"\n"}
           <span className="line-number">15</span>{" "}
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import ProjectCard from "../components/ProjectCard";
 import "../styles/Projects.scss";
 
@@ -9,7 +9,7 @@ const Projects = () => {
   useEffect(() => {
     const fetchProjects = async () => {
       try {
-        const isProduction = process.env.NODE_ENV === "production";
+        const isProduction = import.meta.env.PROD;
         const response = await fetch(
           isProduction ? "/api/projects.json" : "/public/api/projects.json"
         );

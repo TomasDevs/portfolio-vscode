@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import Titlebar from "./components/Titlebar";
 import Footer from "./components/Footer";
 import Layout from "./components/Layout";
