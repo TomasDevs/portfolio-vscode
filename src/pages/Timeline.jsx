@@ -9,6 +9,11 @@ const Timeline = () => {
         "Graduated from College of Polytechnics Jihlava with a Bachelor's degree.",
     },
     {
+      date: "February 2025 – Present",
+      title: "Frontend Developer at PORTA",
+      description: "Working as a Frontend Developer at PORTA in Brno.",
+    },
+    {
       date: "October 2024",
       title: "Launched Personal Portfolio",
       description: "Launched my portfolio with React to showcase my projects.",
@@ -24,9 +29,16 @@ const Timeline = () => {
       description: "Shared my first article on Dev.to.",
     },
     {
-      date: "August 2019",
-      title: "Started First Commercial Job as Developer",
-      description: "Started working as a developer on real projects.",
+      date: "October 2019 – January 2025",
+      title: "Frontend Developer at WEBHOUSE",
+      description:
+        "Spent more than five years as a Frontend Developer at WEBHOUSE, s.r.o. in Jihlava.",
+    },
+    {
+      date: "August 2019 – September 2019",
+      title: "First Commercial Job: Junior Software Developer at NUVIA",
+      description:
+        "Started my career as a Junior Software Developer at NUVIA in Třebíč.",
     },
   ];
 
