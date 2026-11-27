@@ -3,7 +3,7 @@ import "../styles/Timeline.scss";
 const Timeline = () => {
   const events = [
     {
-      date: "2025 – Present",
+      date: "September 2025 – Present",
       title: "Master's Degree in Information Science at CZU Prague",
       description:
         "Part-time Master's (Ing.) studies at the Faculty of Economics and Management, Czech University of Life Sciences Prague. Expected graduation in 2027.",
