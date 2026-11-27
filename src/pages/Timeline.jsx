@@ -3,6 +3,12 @@ import "../styles/Timeline.scss";
 const Timeline = () => {
   const events = [
     {
+      date: "2025 – Present",
+      title: "Studying Information Science at CZU Prague",
+      description:
+        "Part-time studies at the Faculty of Economics and Management, Czech University of Life Sciences Prague. Expected graduation in 2027.",
+    },
+    {
       date: "June 2025",
       title: "Bachelor's Degree in Applied Informatics",
       description:
